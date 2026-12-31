@@ -1,0 +1,212 @@
+# versione: 1
+# Elenco unico delle piante: sta dentro l'app iPhone e l'app Android, che poi leggono dal sito la versione più nuova.
+# A ogni modifica aumentare di uno il numero di versione qui sopra, poi: node strumenti/specie.mjs
+# Una riga per specie: categoria; nome; scientifico; annaffiare ogni (giorni); luce (sun, high, mid, low); dove (in, out); minima; concimare ogni (giorni, 0 = no); tipo di concime
+# e, solo se serve, un decimo campo: concime + mesi, riposo + mesi (quasi senz'acqua), inverno (non rallenta), asciutto (d'inverno quasi senz'acqua, come le grasse)
+Appartamento;Pothos;Epipremnum aureum;7;mid;in;12;28;liquido per piante verdi
+Appartamento;Monstera;Monstera deliciosa;8;mid;in;12;21;liquido per piante verdi
+Appartamento;Monstera adansonii;Monstera adansonii;7;mid;in;13;28;liquido per piante verdi
+Appartamento;Filodendro;Philodendron hederaceum;7;mid;in;13;28;liquido per piante verdi
+Appartamento;Sansevieria;Sansevieria trifasciata;21;mid;in;10;56;per piante grasse;asciutto
+Appartamento;Sansevieria cylindrica;Sansevieria cylindrica;21;high;in;10;56;per piante grasse;asciutto
+Appartamento;Zamioculca;Zamioculcas zamiifolia;18;low;in;10;56;liquido per piante verdi;asciutto
+Appartamento;Spatifillo;Spathiphyllum wallisii;5;mid;in;13;28;liquido per piante fiorite
+Appartamento;Falangio (pianta ragno);Chlorophytum comosum;6;mid;in;5;28;liquido per piante verdi
+Appartamento;Ficus benjamin;Ficus benjamina;8;high;in;12;28;liquido per piante verdi
+Appartamento;Ficus elastica;Ficus elastica;9;high;in;10;28;liquido per piante verdi
+Appartamento;Ficus lyrata;Ficus lyrata;8;high;in;13;28;liquido per piante verdi
+Appartamento;Ficus Alii;Ficus binnendijkii;8;high;in;12;28;liquido per piante verdi
+Appartamento;Ficus ginseng;Ficus microcarpa;6;high;in;12;28;liquido per piante verdi
+Appartamento;Pachira;Pachira aquatica;10;mid;in;10;28;liquido per piante verdi
+Appartamento;Schefflera;Schefflera arboricola;8;mid;in;10;28;liquido per piante verdi
+Appartamento;Dracena marginata;Dracaena marginata;10;mid;in;12;35;liquido per piante verdi
+Appartamento;Tronchetto della felicità;Dracaena fragrans;10;mid;in;12;35;liquido per piante verdi
+Appartamento;Lucky bamboo;Dracaena sanderiana;7;low;in;12;56;liquido per piante verdi
+Appartamento;Yucca;Yucca elephantipes;14;high;in;0;42;liquido per piante verdi
+Appartamento;Beaucarnea (mangiafumo);Beaucarnea recurvata;18;high;in;5;56;per piante grasse;asciutto
+Appartamento;Kentia;Howea forsteriana;8;mid;in;10;28;liquido per piante verdi
+Appartamento;Palma areca;Dypsis lutescens;5;high;in;12;21;liquido per piante verdi
+Appartamento;Chamaedorea;Chamaedorea elegans;7;low;in;10;28;liquido per piante verdi
+Appartamento;Aglaonema;Aglaonema commutatum;8;low;in;13;35;liquido per piante verdi
+Appartamento;Dieffenbachia;Dieffenbachia seguine;7;mid;in;13;28;liquido per piante verdi
+Appartamento;Singonio;Syngonium podophyllum;6;mid;in;13;28;liquido per piante verdi
+Appartamento;Alocasia;Alocasia amazonica;5;mid;in;15;21;liquido per piante verdi
+Appartamento;Caladio;Caladium bicolor;4;mid;in;15;21;liquido per piante verdi;riposo 11 12 1 2
+Appartamento;Calathea;Calathea orbifolia;4;mid;in;15;28;liquido per piante verdi
+Appartamento;Maranta;Maranta leuconeura;5;mid;in;14;28;liquido per piante verdi
+Appartamento;Stromanthe;Stromanthe sanguinea;5;mid;in;15;28;liquido per piante verdi
+Appartamento;Felce di Boston;Nephrolepis exaltata;3;mid;in;10;35;liquido per piante verdi
+Appartamento;Capelvenere;Adiantum raddianum;3;low;in;10;42;liquido per piante verdi
+Appartamento;Felce nido d'uccello;Asplenium nidus;5;low;in;13;35;liquido per piante verdi
+Appartamento;Asparagina;Asparagus setaceus;5;mid;in;8;28;liquido per piante verdi
+Appartamento;Aspidistra;Aspidistra elatior;12;low;in;-5;56;liquido per piante verdi
+Appartamento;Peperomia;Peperomia obtusifolia;9;mid;in;12;42;liquido per piante verdi
+Appartamento;Pilea;Pilea peperomioides;7;mid;in;8;28;liquido per piante verdi
+Appartamento;Fittonia;Fittonia albivenis;4;mid;in;15;35;liquido per piante verdi
+Appartamento;Tradescantia (erba miseria);Tradescantia zebrina;5;mid;in;5;28;liquido per piante verdi
+Appartamento;Hoya;Hoya carnosa;12;high;in;10;35;liquido per piante fiorite
+Appartamento;Ceropegia (collana di cuori);Ceropegia woodii;14;high;in;10;42;per piante grasse;asciutto
+Appartamento;Edera da interno;Hedera helix 'interno';6;mid;in;0;35;liquido per piante verdi
+Appartamento;Croton;Codiaeum variegatum;5;high;in;15;21;liquido per piante verdi
+Appartamento;Coleus;Coleus scutellarioides;3;high;in;12;21;liquido per piante verdi
+Appartamento;Nertera;Nertera granadensis;3;mid;in;7;42;liquido per piante verdi
+Appartamento;Pianta del caffè;Coffea arabica;5;mid;in;15;28;per acidofile
+Appartamento;Banano nano;Musa acuminata;4;high;in;12;14;liquido per piante verdi
+Appartamento;Strelitzia;Strelitzia reginae;9;sun;in;5;21;liquido per piante fiorite
+Appartamento;Drosera (carnivora);Drosera capensis;2;sun;in;5;0;;inverno
+Appartamento;Venere acchiappamosche;Dionaea muscipula;3;sun;in;-3;0;;inverno
+Appartamento;Tillandsia;Tillandsia ionantha;7;high;in;10;42;specifico per orchidee
+Appartamento;Guzmania;Guzmania lingulata;7;mid;in;15;42;specifico per orchidee
+Appartamento;Vriesea;Vriesea splendens;7;mid;in;15;42;specifico per orchidee
+Fiorite da interno;Orchidea Phalaenopsis;Phalaenopsis;8;mid;in;15;28;specifico per orchidee
+Fiorite da interno;Orchidea Cymbidium;Cymbidium;6;high;in;5;21;specifico per orchidee
+Fiorite da interno;Orchidea Dendrobium;Dendrobium nobile;7;high;in;10;21;specifico per orchidee;concime 4 5 6 7 8
+Fiorite da interno;Anthurium;Anthurium andraeanum;6;mid;in;14;28;liquido per piante fiorite
+Fiorite da interno;Violetta africana;Saintpaulia ionantha;5;mid;in;15;21;liquido per piante fiorite
+Fiorite da interno;Aeschynanthus;Aeschynanthus radicans;7;high;in;13;28;liquido per piante fiorite
+Fiorite da interno;Clivia;Clivia miniata;10;mid;in;5;28;liquido per piante fiorite;concime 2 3 4 5 6 7 8
+Fiorite da interno;Kalanchoe;Kalanchoe blossfeldiana;10;high;in;8;21;liquido per piante fiorite
+Fiorite da interno;Stella di Natale;Euphorbia pulcherrima;6;high;in;13;0;;inverno
+Fiorite da interno;Cactus di Natale;Schlumbergera;8;mid;in;10;28;per piante grasse;inverno
+Fiorite da interno;Amarillide;Hippeastrum;7;high;in;5;21;liquido per piante fiorite;concime 2 3 4 5 6 7 8, riposo 9 10 11, inverno
+Fiorite da interno;Medinilla;Medinilla magnifica;5;mid;in;15;21;liquido per piante fiorite
+Fiorite da interno;Gardenia;Gardenia jasminoides;3;high;in;7;21;per acidofile
+Fiorite da interno;Azalea;Rhododendron simsii;3;mid;out;0;21;per acidofile;concime 3 4 5 6 7
+Fiorite da interno;Ciclamino;Cyclamen persicum;4;mid;out;3;14;liquido per piante fiorite;concime 1 2 3 10 11 12, riposo 6 7 8, inverno
+Fiori da balcone;Primula;Primula vulgaris;3;mid;out;-10;14;liquido per piante fiorite;concime 1 2 3 10 11 12, inverno
+Grasse e succulente;Aloe vera;Aloe barbadensis;18;sun;in;5;56;per piante grasse
+Grasse e succulente;Aloe tigre;Gonialoe variegata;16;high;in;5;56;per piante grasse
+Grasse e succulente;Aeonium;Aeonium arboreum;12;sun;out;3;56;per piante grasse;riposo 7 8
+Grasse e succulente;Crassula Campfire;Crassula capitella;14;sun;out;3;56;per piante grasse
+Grasse e succulente;Crassula pellucida;Crassula pellucida;12;high;out;3;56;per piante grasse
+Grasse e succulente;Aptenia;Mesembryanthemum cordifolium;10;sun;out;2;56;per piante grasse
+Grasse e succulente;Delosperma;Delosperma cooperi;10;sun;out;-10;56;per piante grasse
+Grasse e succulente;Senecio blu;Curio talinoides;14;sun;in;2;56;per piante grasse
+Grasse e succulente;Echeveria;Echeveria elegans;14;sun;in;3;56;per piante grasse
+Grasse e succulente;Crassula (albero di giada);Crassula ovata;14;high;in;5;56;per piante grasse
+Grasse e succulente;Cactus;Cactaceae;21;sun;in;3;56;per piante grasse
+Grasse e succulente;Opunzia (fico d'India);Opuntia ficus-indica;21;sun;out;-5;56;per piante grasse
+Grasse e succulente;Echinocactus (cuscino della suocera);Echinocactus grusonii;25;sun;in;3;56;per piante grasse
+Grasse e succulente;Mammillaria;Mammillaria;21;sun;in;3;56;per piante grasse
+Grasse e succulente;Haworthia;Haworthia fasciata;16;high;in;5;56;per piante grasse
+Grasse e succulente;Lithops (sassi viventi);Lithops;28;sun;in;5;0;;riposo 11 12 1 2 3 7 8
+Grasse e succulente;Sedum;Sedum morganianum;12;sun;in;5;56;per piante grasse
+Grasse e succulente;Semprevivo;Sempervivum tectorum;14;sun;out;-15;0;
+Grasse e succulente;Graptopetalum;Graptopetalum paraguayense;14;sun;out;-3;56;per piante grasse
+Grasse e succulente;Portulacaria;Portulacaria afra;12;sun;in;5;42;per piante grasse
+Grasse e succulente;Euforbia trigona;Euphorbia trigona;18;high;in;10;56;per piante grasse
+Grasse e succulente;Agave;Agave americana;21;sun;out;-5;56;per piante grasse
+Grasse e succulente;Lingua di suocera nana;Sansevieria hahnii;21;mid;in;10;56;per piante grasse
+Fiori da balcone;Geranio;Pelargonium zonale;3;sun;out;2;14;per gerani e fiorite da balcone
+Fiori da balcone;Geranio edera;Pelargonium peltatum;3;sun;out;2;14;per gerani e fiorite da balcone
+Fiori da balcone;Surfinia;Petunia surfinia;2;sun;out;5;14;per gerani e fiorite da balcone
+Fiori da balcone;Petunia;Petunia hybrida;2;sun;out;5;14;per gerani e fiorite da balcone
+Fiori da balcone;Calibrachoa (million bells);Calibrachoa;2;sun;out;5;14;per gerani e fiorite da balcone
+Fiori da balcone;Begonia;Begonia semperflorens;4;mid;out;8;14;liquido per piante fiorite
+Fiori da balcone;Impatiens (fiori di vetro);Impatiens walleriana;2;mid;out;8;14;liquido per piante fiorite
+Fiori da balcone;Viola del pensiero;Viola wittrockiana;3;mid;out;-10;21;liquido per piante fiorite;concime 1 2 3 10 11 12
+Fiori da balcone;Margherita;Argyranthemum frutescens;3;sun;out;2;14;per gerani e fiorite da balcone
+Fiori da balcone;Gerbera;Gerbera jamesonii;4;high;out;5;14;liquido per piante fiorite
+Fiori da balcone;Dalia;Dahlia;3;sun;out;5;14;liquido per piante fiorite;riposo 11 12 1 2 3
+Fiori da balcone;Crisantemo;Chrysanthemum;3;sun;out;-5;14;liquido per piante fiorite
+Fiori da balcone;Verbena;Verbena hybrida;3;sun;out;3;14;per gerani e fiorite da balcone
+Fiori da balcone;Portulaca;Portulaca grandiflora;5;sun;out;8;21;liquido per piante fiorite
+Fiori da balcone;Lantana;Lantana camara;4;sun;out;3;14;liquido per piante fiorite
+Fiori da balcone;Fucsia;Fuchsia hybrida;3;mid;out;3;14;liquido per piante fiorite
+Fiori da balcone;Dipladenia;Mandevilla sanderi;4;sun;out;8;14;liquido per piante fiorite
+Fiori da balcone;Plumbago (gelsomino azzurro);Plumbago auriculata;4;sun;out;0;14;liquido per piante fiorite
+Fiori da balcone;Ortensia;Hydrangea macrophylla;3;mid;out;-8;21;per acidofile;concime 3 4 5 6 7 8
+Fiori da balcone;Erica;Erica gracilis;3;sun;out;0;28;per acidofile
+Fiori da balcone;Elleboro (rosa di Natale);Helleborus niger;5;mid;out;-12;28;liquido per piante fiorite;concime 1 2 3 10 11 12
+Fiori da balcone;Narciso;Narcissus;4;sun;out;-12;0;;riposo 6 7 8 9
+Fiori da balcone;Tulipano;Tulipa;5;sun;out;-12;0;;riposo 6 7 8 9
+Fiori da balcone;Giacinto;Hyacinthus orientalis;5;high;out;-10;0;;riposo 6 7 8 9
+Fiori da balcone;Lavanda;Lavandula angustifolia;8;sun;out;-12;182;granulare a lenta cessione
+Aromatiche;Basilico;Ocimum basilicum;2;sun;out;10;21;organico per orto e aromatiche
+Aromatiche;Rosmarino;Salvia rosmarinus;6;sun;out;-7;42;organico per orto e aromatiche
+Aromatiche;Salvia;Salvia officinalis;5;sun;out;-8;42;organico per orto e aromatiche
+Aromatiche;Prezzemolo;Petroselinum crispum;3;mid;out;-5;21;organico per orto e aromatiche
+Aromatiche;Menta;Mentha spicata;2;mid;out;-12;28;organico per orto e aromatiche
+Aromatiche;Timo;Thymus vulgaris;7;sun;out;-12;0;
+Aromatiche;Origano;Origanum vulgare;7;sun;out;-10;0;
+Aromatiche;Maggiorana;Origanum majorana;4;sun;out;3;42;organico per orto e aromatiche
+Aromatiche;Erba cipollina;Allium schoenoprasum;3;sun;out;-12;28;organico per orto e aromatiche
+Aromatiche;Alloro;Laurus nobilis;7;sun;out;-7;91;granulare a lenta cessione;concime 3 4 5 6 7 8
+Aromatiche;Melissa;Melissa officinalis;3;mid;out;-12;42;organico per orto e aromatiche
+Aromatiche;Coriandolo;Coriandrum sativum;3;sun;out;-2;28;organico per orto e aromatiche
+Aromatiche;Citronella;Pelargonium citrosum;4;sun;out;3;21;per gerani e fiorite da balcone
+Orto e frutta;Pomodoro;Solanum lycopersicum;2;sun;out;8;14;organico per orto e aromatiche
+Orto e frutta;Peperoncino;Capsicum annuum;2;sun;out;8;14;organico per orto e aromatiche
+Orto e frutta;Peperone;Capsicum annuum grossum;2;sun;out;10;14;organico per orto e aromatiche
+Orto e frutta;Melanzana;Solanum melongena;2;sun;out;10;14;organico per orto e aromatiche
+Orto e frutta;Zucchina;Cucurbita pepo;2;sun;out;8;14;organico per orto e aromatiche
+Orto e frutta;Cetriolo;Cucumis sativus;2;sun;out;10;14;organico per orto e aromatiche
+Orto e frutta;Lattuga;Lactuca sativa;2;mid;out;-2;21;organico per orto e aromatiche
+Orto e frutta;Rucola;Eruca sativa;2;mid;out;-3;28;organico per orto e aromatiche
+Orto e frutta;Fragola;Fragaria ananassa;2;sun;out;-12;14;organico per orto e aromatiche
+Orto e frutta;Mirtillo;Vaccinium corymbosum;3;sun;out;-12;28;per acidofile;concime 3 4 5 6 7
+Orto e frutta;Lampone;Rubus idaeus;3;sun;out;-12;42;organico per orto e aromatiche
+Orto e frutta;Limone;Citrus limon;4;sun;out;0;21;specifico per agrumi
+Orto e frutta;Arancio;Citrus sinensis;4;sun;out;0;21;specifico per agrumi
+Orto e frutta;Mandarino;Citrus reticulata;4;sun;out;-2;21;specifico per agrumi
+Orto e frutta;Kumquat (mandarino cinese);Citrus japonica;4;sun;out;-5;21;specifico per agrumi
+Orto e frutta;Calamondino;Citrus microcarpa;4;sun;out;2;21;specifico per agrumi
+Orto e frutta;Olivo;Olea europaea;8;sun;out;-7;91;granulare a lenta cessione;concime 3 4 5 6 7 8
+Orto e frutta;Fico;Ficus carica;5;sun;out;-10;42;organico per orto e aromatiche;concime 3 4 5 6 7 8
+Orto e frutta;Melograno;Punica granatum;6;sun;out;-10;42;organico per orto e aromatiche;concime 3 4 5 6 7 8
+Arbusti e rampicanti;Rosa in vaso;Rosa;3;sun;out;-12;14;per rose;concime 3 4 5 6 7 8
+Arbusti e rampicanti;Falso gelsomino (rincospermo);Trachelospermum jasminoides;4;sun;out;-8;21;liquido per piante fiorite
+Arbusti e rampicanti;Gelsomino;Jasminum officinale;4;sun;out;-8;21;liquido per piante fiorite
+Arbusti e rampicanti;Bouganvillea;Bougainvillea glabra;5;sun;out;3;14;liquido per piante fiorite
+Arbusti e rampicanti;Oleandro;Nerium oleander;5;sun;out;-5;21;liquido per piante fiorite
+Arbusti e rampicanti;Ibisco;Hibiscus rosa-sinensis;3;sun;out;7;14;liquido per piante fiorite
+Arbusti e rampicanti;Camelia;Camellia japonica;4;mid;out;-8;28;per acidofile;concime 3 4 5 6 7
+Arbusti e rampicanti;Glicine;Wisteria sinensis;5;sun;out;-12;91;granulare a lenta cessione;concime 3 4 5 6 7 8
+Arbusti e rampicanti;Edera;Hedera helix;6;mid;out;-12;42;liquido per piante verdi
+Arbusti e rampicanti;Clematide;Clematis;3;mid;out;-12;28;liquido per piante fiorite
+Arbusti e rampicanti;Passiflora;Passiflora caerulea;3;sun;out;-7;21;liquido per piante fiorite
+Arbusti e rampicanti;Bosso;Buxus sempervirens;5;mid;out;-12;91;granulare a lenta cessione;concime 3 4 5 6 7 8
+Arbusti e rampicanti;Evonimo;Euonymus japonicus;6;mid;out;-12;91;granulare a lenta cessione;concime 3 4 5 6 7 8
+Arbusti e rampicanti;Evonimo strisciante;Euonymus fortunei;6;mid;out;-12;91;granulare a lenta cessione;concime 3 4 5 6 7 8
+Arbusti e rampicanti;Fotinia;Photinia fraseri;6;sun;out;-12;91;granulare a lenta cessione;concime 3 4 5 6 7 8
+Arbusti e rampicanti;Pittosporo;Pittosporum tobira;7;sun;out;-7;91;granulare a lenta cessione;concime 3 4 5 6 7 8
+Arbusti e rampicanti;Acero giapponese;Acer palmatum;3;mid;out;-12;56;per acidofile;concime 3 4 5 6 7
+Arbusti e rampicanti;Cipresso limone;Cupressus macrocarpa;4;sun;out;-7;91;granulare a lenta cessione;concime 3 4 5 6 7 8
+Arbusti e rampicanti;Palma nana;Chamaerops humilis;9;sun;out;-10;91;granulare a lenta cessione
+Arbusti e rampicanti;Cycas;Cycas revoluta;12;high;out;-5;91;granulare a lenta cessione
+Arbusti e rampicanti;Bambù;Phyllostachys;3;mid;out;-12;91;granulare a lenta cessione
+Fiorite da interno;Primula obconica;Primula obconica;3;mid;in;5;14;liquido per piante fiorite;concime 1 2 3 10 11 12, inverno
+
+# Altri nomi scientifici della stessa pianta, come li restituisce Pl@ntNet: altro nome (minuscolo) = nome usato sopra
+aloe vera = Aloe barbadensis
+aloe variegata = Gonialoe variegata
+haworthiopsis attenuata = Haworthia fasciata
+haworthiopsis fasciata = Haworthia fasciata
+senecio mandraliscae = Curio talinoides
+senecio talinoides = Curio talinoides
+dracaena trifasciata = Sansevieria trifasciata
+dracaena angolensis = Sansevieria cylindrica
+dracaena braunii = Dracaena sanderiana
+aptenia cordifolia = Mesembryanthemum cordifolium
+goeppertia orbifolia = Calathea orbifolia
+chrysalidocarpus lutescens = Dypsis lutescens
+streptocarpus ionanthus = Saintpaulia ionantha
+yucca gigantea = Yucca elephantipes
+heptapleurum arboricola = Schefflera arboricola
+stromanthe thalia = Stromanthe sanguinea
+ceropegia linearis = Ceropegia woodii
+citrus aurantium = Citrus sinensis
+petunia atkinsiana = Petunia hybrida
+glandularia hybrida = Verbena hybrida
+pelargonium hortorum = Pelargonium zonale
+begonia cucullata = Begonia semperflorens
+primula acaulis = Primula vulgaris
+hesperocyparis macrocarpa = Cupressus macrocarpa
+eruca vesicaria = Eruca sativa
+kroenleinia grusonii = Echinocactus grusonii
+rosmarinus officinalis = Salvia rosmarinus
+schlumbergera truncata = Schlumbergera
+schlumbergera buckleyi = Schlumbergera
+phalaenopsis amabilis = Phalaenopsis
+chrysanthemum morifolium = Chrysanthemum
+tulipa gesneriana = Tulipa
